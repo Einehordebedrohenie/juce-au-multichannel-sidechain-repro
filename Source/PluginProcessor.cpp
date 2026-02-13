@@ -53,7 +53,7 @@ AUMCSCAudioProcessor::AUMCSCAudioProcessor()
                        .withInput  ("Input",  juce::AudioChannelSet::stereo(), true)
                       #endif
                        .withOutput ("Output", juce::AudioChannelSet::stereo(), true)
-                       .withInput  ("Sidechain", juce::AudioChannelSet::stereo(), false) // as soon as I remove this line, Multichannel processing works, but no sidechain anymore.
+                       .withInput  ("Sidechain", juce::AudioChannelSet::stereo(), false) // as soon as I remove this line, Multichannel processing works, but no sidechain anymore of course
                      #endif
                        )
 #endif
